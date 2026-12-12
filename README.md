@@ -4,7 +4,7 @@ ICT205 Assessment 2: an original Flutter/Dart front-end fitness dashboard with f
 
 ## Run
 
-Install a stable Flutter SDK (the project is validated using the version recorded in docs/testing.md). Configure Android SDK, a compatible Java JDK, and an emulator or physical device. For iOS use macOS with full Xcode and an installed simulator runtime. The Dart SDK comes with Flutter.
+Install Flutter 3.50 or newer (the project is validated using the version recorded in docs/testing.md). Configure Android SDK, a compatible Java JDK, and an emulator or physical device. For iOS use macOS with full Xcode and an installed simulator runtime. The Dart SDK comes with Flutter.
 
 ```sh
 flutter pub get
@@ -15,7 +15,7 @@ flutter run -d <device-id>
 flutter build apk --debug
 ```
 
-The repository includes Android and iOS runner projects. No account, API key, database or backend is needed. `pubspec.lock` records the tested package versions. If your SDK is older than the tested version, update Flutter before reproducing the build.
+The repository includes Android and iOS runner projects and the Gradle wrapper. The official material_ui and cupertino_ui packages match the Flutter 3.50 design-library separation. No account, API key, database or backend is needed. `pubspec.lock` records the tested package versions. If your SDK is older than the tested version, update Flutter before reproducing the build.
 
 ## Demonstration
 

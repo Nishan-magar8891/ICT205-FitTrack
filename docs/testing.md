@@ -24,7 +24,7 @@ Execution date: 12 December 2026. Environment: macOS 26.5.1 arm64; Flutter 3.50.
 | T16 | Manual screen reader | TalkBack or VoiceOver navigation | Understandable announcements and order | Not performed | UNVERIFIED | No manual result claimed |
 | T17 | Actual iOS build and run | iPhone simulator | Compile and execute | Full Xcode and runtime absent | NOT COMPLETE | flutter-doctor.txt |
 
-The current automated suite contains 22 passing tests. Initial failures exposed a missing chart parenthesis, an obsolete generated counter test, large-text row overflow, an opaque panel hiding Material feedback and low-contrast chip labels. These were corrected and the affected suite rerun. The latest pass is evidence of these specific checks, not a guarantee of full accessibility conformance or a human usability study. No participants or feedback are invented.
+The current automated suite contains 22 passing tests. Official material_ui 1.13.0 and cupertino_ui 1.1.8 provide design widgets on Flutter 3.50.3. Initial failures exposed a missing chart parenthesis, an obsolete generated counter test, large-text row overflow, an opaque panel hiding Material feedback and low-contrast chip labels. These were corrected and the affected suite rerun. The latest pass is evidence of these specific checks, not a guarantee of full accessibility conformance or a human usability study. No participants or feedback are invented.
 
 ## Reproduce the device evidence
 

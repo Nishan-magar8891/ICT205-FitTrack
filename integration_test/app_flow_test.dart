@@ -71,7 +71,9 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, '210 min'));
     await tester.pumpAndSettle();
-    await capture('06-profile', 14);
+    await capture('06-profile', 8);
+    await tester.ensureVisible(find.text('Privacy comes first'));
+    await capture('06-privacy', 6);
     await tester.tap(find.text('Today').last);
     await tester.pumpAndSettle();
     // The host rotates the emulator at this capture for genuine landscape evidence.

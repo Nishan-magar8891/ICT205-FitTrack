@@ -22,4 +22,4 @@ The brief requires a minimum of four screens; the user's six-screen plan will be
 | R14 | AI/tool disclosure and missing student fields | Honest Codex/ChatGPT contribution description; blank signature and placeholders | Final student review | NOT COMPLETE |
 
 ## Initial environment
-macOS 26.5.1, arm64, 65 GiB available; Git 2.50.1; Java 17 available. Full Xcode, Android SDK, Flutter and gh not initially on PATH. Browser target profile displays owner controls and no public repositories; CLI identity and remote permission remain unverified. Figma tab exists but canvas screenshot is blank and accessibility exposes browser chrome only. Prefer editable local SVG/HTML design fallback if editing remains unavailable.
+macOS 26.5.1, arm64, 65 GiB available; Git 2.50.1; Java 17 available. Full Xcode, Android SDK, Flutter and gh not initially on PATH. Browser target profile displays owner controls and no public repositories; CLI identity and remote permission remain unverified. Figma tab exists but editing was unavailable. Later connector attempt was denied access to the supplied file. Prefer editable local SVG/HTML design fallback if editing remains unavailable.
