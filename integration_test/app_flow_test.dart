@@ -19,22 +19,22 @@ void main() {
       );
     }
 
-    await capture('01-welcome', 12);
+    await capture('01-welcome', 6);
     await tester.ensureVisible(find.byKey(const Key('start')));
     await tester.tap(find.byKey(const Key('start')));
     await tester.pumpAndSettle();
     expect(find.text('20 / 45 min'), findsOneWidget);
-    await capture('02-dashboard', 14);
+    await capture('02-dashboard', 7);
     await tester.tap(find.text('Workouts').last);
     await tester.pumpAndSettle();
-    await capture('03-workouts', 10);
+    await capture('03-workouts', 5);
     await tester.tap(find.widgetWithText(ChoiceChip, 'Recovery'));
     await tester.pumpAndSettle();
     expect(find.byType(WorkoutCard), findsOneWidget);
-    await capture('03-filtered', 6);
+    await capture('03-filtered', 3);
     await tester.tap(find.byType(WorkoutCard));
     await tester.pumpAndSettle();
-    await capture('04-details', 12);
+    await capture('04-details', 6);
     await tester.ensureVisible(find.text('Log this workout'));
     await tester.tap(find.text('Log this workout'));
     await tester.pumpAndSettle();
@@ -52,7 +52,7 @@ void main() {
     await tester.ensureVisible(find.byKey(const Key('save-activity')));
     await tester.tap(find.byKey(const Key('save-activity')));
     await tester.pumpAndSettle();
-    await capture('05-validation', 12);
+    await capture('05-validation', 6);
     expect(find.text('Enter an activity name.'), findsOneWidget);
     await tester.enterText(
       find.byKey(const Key('activity-name')),
@@ -62,25 +62,25 @@ void main() {
     // Hide the keyboard before saving and capturing feedback.
     await SystemChannels.textInput.invokeMethod<void>('TextInput.hide');
     await tester.pumpAndSettle();
-    await capture('05-filled', 6);
+    await capture('05-filled', 3);
     await tester.ensureVisible(find.byKey(const Key('save-activity')));
     await tester.tap(find.byKey(const Key('save-activity')));
     await tester.pumpAndSettle();
     expect(find.text('50 / 45 min'), findsOneWidget);
-    await capture('05-saved', 10);
+    await capture('05-saved', 5);
     await tester.tap(find.text('Profile').last);
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, '210 min'));
     await tester.pumpAndSettle();
-    await capture('06-profile', 8);
+    await capture('06-profile', 4);
     await tester.ensureVisible(find.text('Privacy comes first'));
-    await capture('06-privacy', 6);
+    await capture('06-privacy', 3);
     await tester.tap(find.text('Today').last);
     await tester.pumpAndSettle();
     // The host rotates the emulator at this capture for genuine landscape evidence.
-    await capture('rotate-now', 5);
+    await capture('rotate-now', 3);
     await tester.pumpAndSettle();
-    await capture('07-responsive', 14);
+    await capture('07-responsive', 7);
     expect(tester.takeException(), isNull);
   });
 }
