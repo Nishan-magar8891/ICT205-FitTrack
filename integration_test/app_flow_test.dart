@@ -6,14 +6,14 @@ import 'package:fittrack/main.dart' as app;
 import 'package:fittrack/screens/workouts.dart';
 
 void main() {
-  final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+  IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('actual Android six-screen flow and evidence', (tester) async {
     app.main();
     await tester.pumpAndSettle();
-    await binding.convertFlutterSurfaceToImage();
+
     await tester.pumpAndSettle();
     Future<void> capture(String name, int seconds) async {
-      await binding.takeScreenshot(name);
+      debugPrintSynchronously('FITTRACK_CAPTURE:$name');
       await tester.runAsync(
         () => Future<void>.delayed(Duration(seconds: seconds)),
       );

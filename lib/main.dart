@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 
 import 'models/fitness.dart';
 import 'theme.dart';
@@ -7,7 +8,11 @@ import 'screens/workouts.dart';
 import 'screens/profile.dart';
 import 'widgets/common.dart';
 
-void main() => runApp(const FitTrackApp());
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.dark);
+  runApp(const FitTrackApp());
+}
 
 class FitTrackApp extends StatefulWidget {
   const FitTrackApp({super.key, this.state, this.platform});

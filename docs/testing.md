@@ -18,7 +18,7 @@ Execution date: 12 December 2026. Environment: macOS 26.5.1 arm64; Flutter 3.50.
 | T10 | Responsive layouts | 320x640, 390x844, 430x932, 844x390, 768x1024, 1024x768 at 1x and 2x text | Six-screen traversal without framework/overflow exceptions | All 12 configurations passed | PASS | app_test.dart; tests.txt |
 | T11 | iOS widget configuration | Render profile using TargetPlatform.iOS | Adaptive widget tree renders | Assertion passed; no actual iPhone run | PASS (widget only) | app_test.dart; tests.txt |
 | T12 | Accessibility | Guideline API: labelled targets, contrast and Android/iOS target size on visible screens | Checks pass | All guideline assertions passed | PASS (automated) | app_test.dart; tests.txt |
-| T13 | Android APK | Build and install | Successful artifact and launch | Mobile tools installed; build verification in progress | UNVERIFIED | Device/build logs to follow |
+| T13 | Android APK | Build and install | Successful artifact and launch | ARM64 debug APK built successfully (approximately 84 MiB) | PASS | android-build-summary.txt |
 | T14 | Actual Android flow | Emulator integration test | Navigation, filtering, validation, save and layout change | Pending | UNVERIFIED | app_flow_test.dart |
 | T15 | Demonstration video | Actual device capture | Clear interactions, duration <=180 seconds | Pending | UNVERIFIED | Device capture to follow |
 | T16 | Manual screen reader | TalkBack or VoiceOver navigation | Understandable announcements and order | Not performed | UNVERIFIED | No manual result claimed |

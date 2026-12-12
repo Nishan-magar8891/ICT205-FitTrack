@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 
 const forest = Color(0xFF245C43);
 const ink = Color(0xFF192B24);
@@ -31,6 +32,7 @@ ThemeData buildTheme() {
       foregroundColor: ink,
       surfaceTintColor: Colors.transparent,
       centerTitle: false,
+      systemOverlayStyle: SystemUiOverlayStyle.dark,
     ),
     textTheme: const TextTheme(
       headlineLarge: TextStyle(
