@@ -45,7 +45,7 @@ class WorkoutCard extends StatelessWidget {
   final Workout workout;
   final VoidCallback onTap;
   @override
-  Widget build(BuildContext context) => Semantics(button: true,
+  Widget build(BuildContext context) => Semantics(button: true, onTap: onTap,
     label: '${workout.name}, ${workout.category}, ${workout.minutes} minutes, ${workout.effort}. Open details',
     child: ExcludeSemantics(child: Card(margin: EdgeInsets.zero, color: Colors.white,
       elevation: 0, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24),
