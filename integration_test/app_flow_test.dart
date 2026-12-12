@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter/services.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:fittrack/main.dart' as app;
 import 'package:fittrack/screens/workouts.dart';
@@ -59,7 +60,7 @@ void main() {
     );
     await tester.enterText(find.byKey(const Key('activity-minutes')), '20');
     // Hide the keyboard before saving and capturing feedback.
-    tester.testTextInput.hide();
+    await SystemChannels.textInput.invokeMethod<void>('TextInput.hide');
     await tester.pumpAndSettle();
     await capture('05-filled', 6);
     await tester.ensureVisible(find.byKey(const Key('save-activity')));
