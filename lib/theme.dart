@@ -80,7 +80,11 @@ ThemeData buildTheme() {
     ),
     chipTheme: const ChipThemeData(
       padding: EdgeInsets.all(8),
-      labelStyle: TextStyle(fontSize: 14),
+      labelStyle: TextStyle(fontSize: 14, color: ink),
+      secondaryLabelStyle: TextStyle(fontSize: 14, color: ink),
+      selectedColor: pale,
+      backgroundColor: Colors.white,
+      checkmarkColor: forest,
       side: BorderSide(color: muted),
     ),
     navigationBarTheme: const NavigationBarThemeData(

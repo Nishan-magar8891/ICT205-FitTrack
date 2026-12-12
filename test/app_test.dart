@@ -147,7 +147,7 @@ void main() {
       });
     }
   }
-  testWidgets('iOS adaptive profile and form routes render', (tester) async {
+  testWidgets('iOS adaptive profile renders', (tester) async {
     await start(tester, platform: TargetPlatform.iOS);
     await tester.tap(find.text('Profile').last);
     await tester.pumpAndSettle();
@@ -171,7 +171,7 @@ void main() {
     await expectLater(tester, meetsGuideline(textContrastGuideline));
     semantics.dispose();
   });
-  testWidgets('form supports large text with visible validation feedback', (
+  testWidgets('form shows visible validation feedback', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -189,4 +189,37 @@ void main() {
       findsOneWidget,
     );
   });
+  testWidgets(
+    'visible workout profile detail and form controls meet accessibility guidelines',
+    (tester) async {
+      final semantics = tester.ensureSemantics();
+      Future<void> check() async {
+        await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(iOSTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(textContrastGuideline));
+      }
+
+      await start(tester);
+      await tester.tap(find.text('Workouts').last);
+      await tester.pumpAndSettle();
+      await check();
+      await tester.ensureVisible(find.byType(WorkoutCard).first);
+      await tester.tap(find.byType(WorkoutCard).first);
+      await tester.pumpAndSettle();
+      await check();
+      await tester.ensureVisible(find.text('Log this workout'));
+      await tester.tap(find.text('Log this workout'));
+      await tester.pumpAndSettle();
+      await check();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Profile').last);
+      await tester.pumpAndSettle();
+      await check();
+      semantics.dispose();
+    },
+  );
 }
