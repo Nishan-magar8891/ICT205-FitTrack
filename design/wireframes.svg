@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="800" viewBox="0 0 2240 800"><rect width="2240" height="800" fill="#eee"/><g font-family="Arial" fill="#222">
+<text x="32" y="38" font-size="24">FitTrack — editable low-fidelity wireframes (design planning, not execution evidence)</text>
+<g transform="translate(32,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Welcome</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Brand / illustration</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Welcome message</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Fictional data notice</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Start exploring</text>
+</g>
+<g transform="translate(400,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Today dashboard</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Daily progress</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Minutes / sessions / energy</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Weekly activity</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Recent activity</text>
+<rect x="20" y="425" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="462" font-size="16">Log activity</text>
+<rect x="20" y="610" width="296" height="48" fill="#ddd"/><text x="34" y="640" font-size="16">Today     Workouts     Profile</text>
+</g>
+<g transform="translate(768,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Workout listing</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Browse workouts</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Category filters</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Workout card</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Workout card</text>
+<rect x="20" y="425" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="462" font-size="16">Workout card</text>
+<rect x="20" y="610" width="296" height="48" fill="#ddd"/><text x="34" y="640" font-size="16">Today     Workouts     Profile</text>
+</g>
+<g transform="translate(1136,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Workout details</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Workout title / category</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Duration / intensity</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Instructions</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Safety note</text>
+<rect x="20" y="425" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="462" font-size="16">Log this workout</text>
+</g>
+<g transform="translate(1504,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Log activity</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Activity name</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Duration (minutes)</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Effort selector</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Validation feedback</text>
+<rect x="20" y="425" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="462" font-size="16">Save activity</text>
+</g>
+<g transform="translate(1872,70)"><rect width="336" height="680" rx="28" fill="white" stroke="#444" stroke-width="2"/><text x="20" y="44" font-size="20">Profile &amp; settings</text>
+<rect x="20" y="85" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="122" font-size="16">Fictional profile</text>
+<rect x="20" y="170" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="207" font-size="16">Weekly goal</text>
+<rect x="20" y="255" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="292" font-size="16">Adaptive preference switch</text>
+<rect x="20" y="340" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="377" font-size="16">Privacy explanation</text>
+<rect x="20" y="425" width="296" height="64" rx="8" fill="#f4f4f4" stroke="#999"/><text x="32" y="462" font-size="16">Reset demo data</text>
+<rect x="20" y="610" width="296" height="48" fill="#ddd"/><text x="34" y="640" font-size="16">Today     Workouts     Profile</text>
+</g>
+</g></svg>

@@ -1,0 +1,24 @@
+00:00 +0: loading <HOME>/Downloads/new/FitTrack/test/app_test.dart
+00:00 +0: <HOME>/Downloads/new/FitTrack/test/fitness_test.dart: validation rejects missing, fractional and out-of-range values
+00:00 +1: <HOME>/Downloads/new/FitTrack/test/fitness_test.dart: adding activity updates today, week and serialised units
+00:00 +2: <HOME>/Downloads/new/FitTrack/test/fitness_test.dart: daily and weekly aggregation use calendar boundaries
+00:00 +3: <HOME>/Downloads/new/FitTrack/test/app_test.dart: startup, navigation, category filtering, details and profile
+00:03 +4: <HOME>/Downloads/new/FitTrack/test/app_test.dart: invalid entry retains errors; valid entry updates dashboard
+00:04 +5: <HOME>/Downloads/new/FitTrack/test/app_test.dart: clear, empty state, reset cancellation and confirmation
+00:07 +6: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 320.0x640.0 text 1.0
+00:08 +7: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 320.0x640.0 text 2.0
+00:09 +8: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 390.0x844.0 text 1.0
+00:09 +9: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 390.0x844.0 text 2.0
+00:10 +10: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 430.0x932.0 text 1.0
+00:10 +11: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 430.0x932.0 text 2.0
+00:11 +12: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 844.0x390.0 text 1.0
+00:11 +13: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 844.0x390.0 text 2.0
+00:11 +14: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 768.0x1024.0 text 1.0
+00:12 +15: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 768.0x1024.0 text 2.0
+00:12 +16: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 1024.0x768.0 text 1.0
+00:13 +17: <HOME>/Downloads/new/FitTrack/test/app_test.dart: six screens fit 1024.0x768.0 text 2.0
+00:13 +18: <HOME>/Downloads/new/FitTrack/test/app_test.dart: iOS adaptive profile renders
+00:13 +19: <HOME>/Downloads/new/FitTrack/test/app_test.dart: labels, contrast and touch targets on welcome and dashboard
+00:14 +20: <HOME>/Downloads/new/FitTrack/test/app_test.dart: form supports large text with visible validation feedback
+00:14 +21: <HOME>/Downloads/new/FitTrack/test/app_test.dart: visible workout profile detail and form controls meet accessibility guidelines
+00:15 +22: All tests passed!

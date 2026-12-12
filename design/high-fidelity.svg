@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="840"><rect width="2240" height="840" fill="#e8e9e3"/><g font-family="Arial" fill="#192B24"><text x="32" y="36" font-size="24">FitTrack — high-fidelity design reference (editable artwork, not app execution evidence)</text>
+<g id="screen-0" transform="translate(32,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">WELCOME</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Make room for</text>
+<text x="24" y="162" font-size="28" font-weight="bold">movement.</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">Your everyday fitness companion</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">Small steps. A clearer picture.</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">Fictional demo data only</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="476" font-size="14" fill="#FFFFFF">Start exploring</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+<g id="screen-1" transform="translate(400,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">TODAY</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Your day, in motion.</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">Daily movement     20 / 45 min</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">Today: 20 min     1 session</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">Weekly activity: M T W T F S S</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="476" font-size="14" fill="#192B24">Recent: Morning walk · 20 min</text>
+<rect x="24" y="522" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="559" font-size="14" fill="#FFFFFF">Log activity</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+<g id="screen-2" transform="translate(768,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">WORKOUTS</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Find your next move.</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">All   Cardio   Strength   Recovery</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">Morning walk · Cardio · 20 min</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">Full-body basics · Strength · 25 min</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="476" font-size="14" fill="#192B24">Evening stretch · Recovery · 10 min</text>
+<rect x="24" y="522" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="559" font-size="14" fill="#FFFFFF">Browse and choose a workout</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+<g id="screen-3" transform="translate(1136,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">WORKOUT DETAILS</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Morning walk</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">CARDIO     Gentle     20 min</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">An easy-paced walk to reset your day.</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">1. Begin with a gentle warm-up.</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="476" font-size="14" fill="#192B24">2. Move at a comfortable pace.</text>
+<rect x="24" y="522" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="559" font-size="14" fill="#FFFFFF">Log this workout</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+<g id="screen-4" transform="translate(1504,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">LOG ACTIVITY</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Every move counts.</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">Activity name: Morning walk</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">Duration (minutes): 20</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">Effort: Easy / Moderate / Hard</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="476" font-size="14" fill="#192B24">Only fictional information is needed.</text>
+<rect x="24" y="522" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="559" font-size="14" fill="#FFFFFF">Save activity</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+<g id="screen-5" transform="translate(1872,65)"><rect width="336" height="740" rx="28" fill="#F5F4EF" stroke="#c6d1c9"/><text x="24" y="40" font-size="15" font-weight="bold">FITTRACK</text><text x="24" y="87" font-size="15" fill="#526359">PROFILE</text>
+<text x="24" y="126" font-size="28" font-weight="bold">Your space. Your</text>
+<text x="24" y="162" font-size="28" font-weight="bold">pace.</text>
+<rect x="24" y="190" width="288" height="68" rx="18" fill="#E3EEDB"/><text x="40" y="227" font-size="14" fill="#192B24">Alex Morgan · Fictional profile</text>
+<rect x="24" y="273" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="310" font-size="14" fill="#192B24">Weekly goal: 150 minutes</text>
+<rect x="24" y="356" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="393" font-size="14" fill="#192B24">Gentle reminders   Off</text>
+<rect x="24" y="439" width="288" height="68" rx="18" fill="#FFFFFF"/><text x="40" y="476" font-size="14" fill="#192B24">Nothing is uploaded or stored online.</text>
+<rect x="24" y="522" width="288" height="68" rx="18" fill="#245C43"/><text x="40" y="559" font-size="14" fill="#FFFFFF">Reset demo data</text>
+<text x="24" y="700" font-size="13" fill="#526359">Today       Workouts       Profile</text></g>
+</g></svg>
